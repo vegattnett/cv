@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Currículum vitae de Alejandro Morales, Lic. en Administración: perfil profesional, experiencia laboral, habilidades y formación académica.">
+  <meta name="theme-color" content="#0f2238">
+  <title>Alejandro Morales | Lic. en Administración — CV</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230f2238'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='25' text-anchor='middle' fill='%23e2c18d'%3EAM%3C/text%3E%3C/svg%3E">
+
+  <!-- Tailwind CSS desde CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0f2238',
+            brand: '#235c94',
+            gold: '#c9a46a',
+            paper: '#f2f0eb',
+            sand: '#f5f2ec'
+          },
+          fontFamily: {
+            sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Fraunces', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #0f2238;
+      --ink-soft: #33475c;
+      --brand: #235c94;
+      --gold: #c9a46a;
+      --gold-deep: #a67c43;
+      --gold-soft: #e2c18d;
+      --paper: #f2f0eb;
+      --sand: #f5f2ec;
+      --line: #e7e0d5;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(1100px 620px at 88% -8%, rgba(35, 92, 148, 0.16), transparent 62%),
+        radial-gradient(900px 560px at -8% 24%, rgba(201, 164, 106, 0.2), transparent 58%);
+      background-repeat: no-repeat;
+    }
+
+    @media (min-width: 1024px) {
+      body {
+        background-attachment: fixed;
+      }
+    }
+
+    /* Enlace de salto para accesibilidad */
+    .skip-link {
+      position: fixed;
+      top: -5rem;
+      left: 1rem;
+      z-index: 100;
+      border-radius: 9999px;
+      background: var(--ink);
+      padding: 0.65rem 1.1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #fff;
+      transition: top 0.2s ease;
+    }
+
+    .skip-link:focus {
+      top: 0.9rem;
+      outline: 2px solid var(--gold-soft);
+      outline-offset: 3px;
+    }
+
+    /* Barra superior (solo pantalla) */
+    .header-inner {
+      position: relative;
+      display: flex;
+      height: 4.25rem;
+      width: 100%;
+      max-width: 70rem;
+      margin: 0 auto;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .header-inner {
+        padding: 0 1.5rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .header-inner {
+        padding: 0 2rem;
+      }
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(15, 34, 56, 0.07);
+      background: rgba(242, 240, 235, 0.84);
+      -webkit-backdrop-filter: blur(16px) saturate(150%);
+      backdrop-filter: blur(16px) saturate(150%);
+    }
+
+    .scroll-progress {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      height: 2px;
+      width: 0;
+      background: linear-gradient(90deg, var(--gold), #3c78b4);
+      transition: width 0.08s linear;
+      pointer-events: none;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin: -0.25rem -0.15rem;
+      padding: 0.25rem 0.15rem;
+      border-radius: 0.75rem;
+      text-decoration: none;
+    }
+
+    .brand:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 4px;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 2.35rem;
+      height: 2.35rem;
+      flex: none;
+      place-items: center;
+      border-radius: 9999px;
+      background: var(--ink);
+      color: var(--gold-soft);
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      box-shadow: 0 6px 14px -8px rgba(15, 34, 56, 0.7);
+      transition: transform 0.2s ease;
+    }
+
+    .brand:hover .brand-mark {
+      transform: translateY(-1px) rotate(-4deg);
+    }
+
+    .brand-name {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .brand-role {
+      display: none;
+      margin-top: 0.14rem;
+      font-size: 0.58rem;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #64748b;
+    }
+
+    @media (min-width: 420px) {
+      .brand-name {
+        font-size: 0.84rem;
+      }
+    }
+
+    @media (min-width: 640px) {
+      .brand-role {
+        display: block;
+      }
+    }
+
+    .nav-link {
+      border-radius: 9999px;
+      padding: 0.5rem 0.8rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #475569;
+      text-decoration: none;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      background: rgba(15, 34, 56, 0.055);
+      color: var(--ink);
+    }
+
+    .nav-link:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .print-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.48rem;
+      flex: none;
+      border-radius: 9999px;
+      background: var(--ink);
+      padding: 0.7rem 1rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #fff;
+      white-space: nowrap;
+      box-shadow: 0 8px 18px -10px rgba(15, 34, 56, 0.75);
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      background: #1a3a5c;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px -10px rgba(15, 34, 56, 0.85);
+    }
+
+    .print-btn:active {
+      transform: translateY(0);
+    }
+
+    .print-btn:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .print-btn svg {
+      width: 0.98rem;
+      height: 0.98rem;
+      color: var(--gold-soft);
+    }
+
+    @media (min-width: 640px) {
+      .print-btn {
+        padding: 0.68rem 1.1rem;
+        font-size: 0.8rem;
+      }
+    }
+
+    /* Lienzo principal */
+    .page-wrap {
+      width: 100%;
+      max-width: 70rem;
+      margin: 0 auto;
+      padding: 1.35rem 1rem 0;
+    }
+
+    @media (min-width: 640px) {
+      .page-wrap {
+        padding: 1.75rem 1.5rem 0;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .page-wrap {
+        padding: 2.1rem 2rem 0;
+      }
+    }
+
+    .cv-card {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border-radius: 1.5rem;
+      background: #fff;
+      box-shadow:
+        0 0 0 1px rgba(15, 34, 56, 0.05),
+        0 1px 2px rgba(15, 34, 56, 0.05),
+        0 28px 60px -28px rgba(15, 34, 56, 0.32),
+        0 10px 24px -14px rgba(15, 34, 56, 0.14);
+    }
+
+    @media (min-width: 640px) {
+      .cv-card {
+        border-radius: 1.9rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .cv-card {
+        border-radius: 2.25rem;
+      }
+    }
+
+    /* Portada */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      padding: 1.75rem 1.25rem 1.7rem;
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(640px 380px at 88% 6%, rgba(95, 152, 212, 0.36), transparent 62%),
+        radial-gradient(460px 320px at 4% 100%, rgba(201, 164, 106, 0.16), transparent 65%),
+        linear-gradient(135deg, #0a192b 0%, #0f243b 48%, #163a5f 100%);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 44px 44px;
+      -webkit-mask-image: radial-gradient(640px 430px at 82% 38%, #000 0%, rgba(0, 0, 0, 0.35) 52%, transparent 86%);
+      mask-image: radial-gradient(640px 430px at 82% 38%, #000 0%, rgba(0, 0, 0, 0.35) 52%, transparent 86%);
+      pointer-events: none;
+    }
+
+    @media (min-width: 640px) {
+      .hero {
+        padding: 2.35rem 2.5rem 2.2rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero {
+        padding: 3rem 3rem 2.75rem;
+      }
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "copy photo"
+        "contact contact";
+      column-gap: 0.9rem;
+      row-gap: 1.35rem;
+    }
+
+    @media (min-width: 640px) {
+      .hero-grid {
+        grid-template-areas:
+          "copy photo"
+          "contact photo";
+        align-items: center;
+        column-gap: 1.75rem;
+        row-gap: 1.5rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        column-gap: 2.25rem;
+        row-gap: 1.75rem;
+      }
+    }
+
+    .hero-copy {
+      grid-area: copy;
+      align-self: end;
+      min-width: 0;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.62rem;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+
+    .eyebrow-line {
+      width: 1.45rem;
+      height: 1px;
+      flex: none;
+      background: linear-gradient(90deg, var(--gold), rgba(201, 164, 106, 0.15));
+    }
+
+    @media (min-width: 640px) {
+      .hero-eyebrow {
+        gap: 0.8rem;
+        font-size: 0.68rem;
+        letter-spacing: 0.24em;
+      }
+
+      .eyebrow-line {
+        width: 2rem;
+      }
+    }
+
+    .hero-name {
+      margin-top: 0.8rem;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2rem, 9.4vw, 2.75rem);
+      font-weight: 600;
+      line-height: 0.95;
+      letter-spacing: -0.025em;
+      color: #fff;
+      text-wrap: balance;
+    }
+
+    @media (min-width: 640px) {
+      .hero-name {
+        margin-top: 0.95rem;
+        font-size: clamp(2.8rem, 5.8vw, 3.4rem);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-name {
+        margin-top: 1.1rem;
+        font-size: clamp(3.35rem, 5vw, 4.5rem);
+      }
+    }
+
+    .hero-role {
+      margin-top: 1rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+      color: #dbe6f2;
+    }
+
+    @media (min-width: 640px) {
+      .hero-role {
+        margin-top: 1.15rem;
+        font-size: 0.76rem;
+        letter-spacing: 0.21em;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-role {
+        margin-top: 1.3rem;
+        font-size: 0.82rem;
+        letter-spacing: 0.23em;
+      }
+    }
+
+    .hero-photo {
+      position: relative;
+      z-index: 0;
+      grid-area: photo;
+      align-self: center;
+      justify-self: end;
+      width: clamp(5.35rem, 24vw, 7.8rem);
+      max-width: 100%;
+    }
+
+    @media (min-width: 640px) {
+      .hero-photo {
+        width: 8.75rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-photo {
+        width: 13.25rem;
+      }
+    }
+
+    @media (min-width: 1024px) and (max-width: 1199px) {
+      .hero-photo {
+        width: 11.5rem;
+      }
+    }
+
+    .photo-frame {
+      position: relative;
+      padding: 0.4rem;
+      border-radius: 1.35rem;
+      background: linear-gradient(150deg, rgba(255, 255, 255, 0.36), rgba(255, 255, 255, 0.07) 55%, rgba(201, 164, 106, 0.24));
+      box-shadow:
+        0 28px 50px -22px rgba(2, 10, 20, 0.8),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    .photo-frame::before {
+      content: "";
+      position: absolute;
+      inset: 0.85rem -0.65rem -0.65rem 0.85rem;
+      z-index: -1;
+      border: 1px solid rgba(226, 193, 141, 0.55);
+      border-radius: 1.45rem;
+      pointer-events: none;
+    }
+
+    .photo-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      border-radius: 1rem;
+      object-fit: cover;
+      object-position: 50% 18%;
+      background: #16314d;
+    }
+
+    .hero-contact {
+      grid-area: contact;
+      align-self: start;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem 1.05rem;
+      margin: 0;
+      padding: 0.9rem 0 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      list-style: none;
+    }
+
+    @media (min-width: 640px) {
+      .hero-contact {
+        gap: 0.4rem 1.2rem;
+        padding-top: 1rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-contact {
+        gap: 0.45rem 1.3rem;
+        padding-top: 1.1rem;
+      }
+    }
+
+    .hero-contact li {
+      min-width: 0;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.3rem 0;
+      border-radius: 0.65rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      line-height: 1.2;
+      color: #dce8f4;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .contact-link:hover {
+      color: #f0d5a8;
+    }
+
+    .contact-link:focus-visible {
+      outline: 2px solid var(--gold-soft);
+      outline-offset: 4px;
+    }
+
+    .contact-icon {
+      display: grid;
+      width: 1.75rem;
+      height: 1.75rem;
+      flex: none;
+      place-items: center;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--gold-soft);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .contact-link:hover .contact-icon {
+      border-color: rgba(226, 193, 141, 0.4);
+      background: rgba(226, 193, 141, 0.16);
+    }
+
+    .contact-icon svg {
+      width: 0.9rem;
+      height: 0.9rem;
+    }
+
+    /* Cuerpo de dos columnas */
+    .cv-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cv-main {
+      order: 1;
+      min-width: 0;
+      padding: 2.15rem 1.25rem 2.5rem;
+      background: #fff;
+    }
+
+    .cv-aside {
+      order: 2;
+      min-width: 0;
+      padding: 2.15rem 1.25rem 2.5rem;
+      border-top: 1px solid #e9e3d9;
+      background: var(--sand);
+    }
+
+    @media (min-width: 640px) {
+      .cv-main {
+        padding: 2.65rem 2.5rem 3rem;
+      }
+
+      .cv-aside {
+        padding: 2.65rem 2.5rem 3rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .cv-body {
+        grid-template-columns: 21rem minmax(0, 1fr);
+        align-items: stretch;
+      }
+
+      .cv-aside {
+        order: 1;
+        padding: 2.85rem 2.1rem 3rem 3rem;
+        border-top: 0;
+        border-right: 1px solid #e9e3d9;
+      }
+
+      .cv-main {
+        order: 2;
+        padding: 2.85rem 3rem 3rem;
+      }
+    }
+
+    .cv-body section {
+      scroll-margin-top: 6rem;
+    }
+
+    .section-block + .section-block {
+      margin-top: 2.75rem;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .section-mark {
+      width: 0.5rem;
+      height: 0.5rem;
+      flex: none;
+      border-radius: 0.1rem;
+      background: linear-gradient(135deg, #dfbe88, #b58a4e);
+      box-shadow: 0 0 0 4px rgba(201, 164, 106, 0.14);
+      transform: rotate(45deg);
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.62rem;
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    @media (min-width: 640px) {
+      .section-title {
+        font-size: 1.8rem;
+      }
+    }
+
+    .cv-main .section-title {
+      font-size: 1.72rem;
+    }
+
+    @media (min-width: 640px) {
+      .cv-main .section-title {
+        font-size: 1.95rem;
+      }
+    }
+
+    .section-rule {
+      height: 1px;
+      margin-top: 0.95rem;
+      background: linear-gradient(90deg, rgba(15, 34, 56, 0.17), rgba(15, 34, 56, 0.07) 55%, transparent);
+    }
+
+    .cv-aside .section-rule {
+      background: linear-gradient(90deg, rgba(15, 34, 56, 0.15), rgba(15, 34, 56, 0.06) 65%, transparent);
+    }
+
+    /* Acerca de mí */
+    .about-text {
+      margin: 1.45rem 0 0;
+      max-width: 64ch;
+      font-size: 1.02rem;
+      line-height: 1.82;
+      letter-spacing: -0.003em;
+      color: #4b5b6e;
+    }
+
+    .about-text strong {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    @media (min-width: 640px) {
+      .about-text {
+        font-size: 1.07rem;
+        line-height: 1.8;
+      }
+    }
+
+    /* Habilidades */
+    .skill-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      column-gap: 1.5rem;
+      margin: 1.1rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    @media (min-width: 480px) and (max-width: 1023px) {
+      .skill-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.62rem 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.94rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #334155;
+    }
+
+    .skill-item:last-child {
+      border-bottom-color: transparent;
+    }
+
+    .skill-check {
+      display: grid;
+      width: 1.15rem;
+      height: 1.15rem;
+      flex: none;
+      place-items: center;
+      border-radius: 9999px;
+      border: 1px solid rgba(35, 92, 148, 0.18);
+      background: #fff;
+      color: var(--brand);
+      box-shadow: 0 1px 2px rgba(15, 34, 56, 0.05);
+    }
+
+    .skill-check svg {
+      width: 0.68rem;
+      height: 0.68rem;
+    }
+
+    /* Educación */
+    .edu-list {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1.2rem;
+    }
+
+    .edu-card {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #e6dfd4;
+      border-radius: 1.05rem;
+      background: rgba(255, 255, 255, 0.84);
+      padding: 1rem 1.05rem 1.05rem;
+      box-shadow: 0 1px 2px rgba(15, 34, 56, 0.035);
+    }
+
+    .edu-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .edu-icon {
+      width: 1.05rem;
+      height: 1.05rem;
+      flex: none;
+      color: var(--gold-deep);
+    }
+
+    .edu-card h3 {
+      margin: 0.7rem 0 0;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .edu-card p {
+      margin: 0.28rem 0 0;
+      font-size: 0.88rem;
+      font-weight: 500;
+      line-height: 1.45;
+      color: #5b6b7d;
+    }
+
+    .date-chip {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #d8e5f2;
+      border-radius: 9999px;
+      background: #edf3fa;
+      padding: 0.28rem 0.65rem;
+      font-size: 0.65rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--brand);
+      white-space: nowrap;
+    }
+
+    /* Experiencia */
+    .timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1.85rem;
+      margin: 1.75rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0.65rem;
+      bottom: 0.9rem;
+      left: 7px;
+      width: 1px;
+      background: linear-gradient(180deg, var(--gold) 0%, #d7e2ee 24%, #d7e2ee 100%);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 2.2rem;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      top: 0.24rem;
+      left: 0;
+      display: grid;
+      width: 15px;
+      height: 15px;
+      place-items: center;
+      border: 2px solid var(--brand);
+      border-radius: 9999px;
+      background: #fff;
+      box-shadow: 0 0 0 4px #edf3fa;
+    }
+
+    .timeline-dot::after {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 9999px;
+      background: var(--gold);
+    }
+
+    .timeline-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .timeline-line {
+      display: none;
+      height: 1px;
+      flex: 1;
+      background: #e2e8f0;
+    }
+
+    @media (min-width: 640px) {
+      .timeline-line {
+        display: block;
+      }
+    }
+
+    .job-title {
+      margin: 0.62rem 0 0;
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.012em;
+      color: var(--ink);
+    }
+
+    @media (min-width: 640px) {
+      .job-title {
+        font-size: 1.2rem;
+      }
+    }
+
+    .job-company {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin: 0.28rem 0 0;
+      font-size: 0.875rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--brand);
+    }
+
+    .job-company svg {
+      width: 0.9rem;
+      height: 0.9rem;
+      flex: none;
+    }
+
+    .job-desc {
+      margin: 0.55rem 0 0;
+      font-size: 0.96rem;
+      line-height: 1.7;
+      color: #4b5b6e;
+    }
+
+    /* Pie de página web */
+    .site-footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.55rem;
+      width: 100%;
+      max-width: 70rem;
+      margin: 0 auto;
+      padding: 1.35rem 1.25rem 2.6rem;
+      text-align: center;
+      font-size: 0.75rem;
+      line-height: 1.5;
+      color: #64748b;
+    }
+
+    .site-footer strong {
+      font-weight: 700;
+      color: #334155;
+    }
+
+    .back-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      color: #475569;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .back-top:hover {
+      color: var(--ink);
+    }
+
+    .back-top:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 3px;
+    }
+
+    .back-top svg {
+      width: 0.85rem;
+      height: 0.85rem;
+    }
+
+    @media (min-width: 640px) {
+      .site-footer {
+        flex-direction: row;
+        padding: 1.5rem 1.5rem 2.6rem;
+        text-align: left;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .site-footer {
+        padding-right: 2rem;
+        padding-left: 2rem;
+      }
+    }
+
+    /* Animación de entrada */
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .reveal {
+      animation: rise 0.75s cubic-bezier(0.22, 0.75, 0.25, 1) both;
+    }
+
+    .reveal-1 { animation-delay: 0.05s; }
+    .reveal-2 { animation-delay: 0.14s; }
+    .reveal-3 { animation-delay: 0.23s; }
+    .reveal-4 { animation-delay: 0.31s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .reveal {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+
+      .scroll-progress {
+        display: none;
+      }
+
+      .brand-mark,
+      .print-btn,
+      .contact-link,
+      .contact-icon {
+        transition: none;
+      }
+    }
+
+    /* Pie solo visible al imprimir */
+    .print-footer {
+      display: none;
+    }
+
+    /* ============================================================
+       ESTILOS DE IMPRESIÓN — A4, una página, legible en blanco y negro
+       ============================================================ */
+    @media print {
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      html,
+      body {
+        width: 100%;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #fff !important;
+        background-image: none !important;
+        color: #1f2f42 !important;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .no-print,
+      .site-header,
+      .site-footer,
+      .skip-link {
+        display: none !important;
+      }
+
+      .page-wrap {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .cv-card {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        overflow: visible !important;
+        border-radius: 0 !important;
+        background: #fff !important;
+        box-shadow: none !important;
+      }
+
+      .reveal {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      /* Portada impresa: fondo blanco para ahorrar tinta y garantizar contraste */
+      .hero {
+        overflow: visible !important;
+        padding: 10.5mm 12mm 5.8mm !important;
+        border-bottom: 1.6pt solid #0f2238 !important;
+        background: #fff !important;
+        color: #0f2238 !important;
+      }
+
+      .hero::before,
+      .hero::after {
+        display: none !important;
+      }
+
+      .hero-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) 30mm !important;
+        grid-template-areas:
+          "copy photo"
+          "contact photo" !important;
+        align-items: center !important;
+        column-gap: 8mm !important;
+        row-gap: 3mm !important;
+      }
+
+      .hero-copy {
+        align-self: end !important;
+      }
+
+      .hero-eyebrow {
+        gap: 2mm !important;
+        font-size: 7.2pt !important;
+        letter-spacing: 0.2em !important;
+        color: #64748b !important;
+      }
+
+      .eyebrow-line {
+        width: 7mm !important;
+        background: #b58a4e !important;
+      }
+
+      .hero-name {
+        margin-top: 2.3mm !important;
+        font-size: 29pt !important;
+        line-height: 1 !important;
+        letter-spacing: -0.02em !important;
+        color: #0f2238 !important;
+      }
+
+      .hero-name span {
+        display: inline !important;
+      }
+
+      .hero-role {
+        margin-top: 2.8mm !important;
+        font-size: 8.6pt !important;
+        letter-spacing: 0.2em !important;
+        color: #235c94 !important;
+      }
+
+      .hero-photo {
+        align-self: center !important;
+        justify-self: end !important;
+        width: 30mm !important;
+        max-width: none !important;
+      }
+
+      .photo-frame {
+        padding: 1mm !important;
+        border-radius: 2.8mm !important;
+        background: #eef2f6 !important;
+        box-shadow: none !important;
+      }
+
+      .photo-frame::before {
+        display: none !important;
+      }
+
+      .photo-frame img {
+        border-radius: 1.9mm !important;
+      }
+
+      .hero-contact {
+        gap: 2mm 5.5mm !important;
+        padding-top: 3.1mm !important;
+        border-top: 0.6pt solid #d7dee7 !important;
+      }
+
+      .contact-link {
+        gap: 1.7mm !important;
+        padding: 0 !important;
+        font-size: 8.5pt !important;
+        color: #24384f !important;
+      }
+
+      .contact-icon {
+        width: 5.3mm !important;
+        height: 5.3mm !important;
+        border: 0.6pt solid #e2d9cb !important;
+        background: #f5f2ec !important;
+        color: #235c94 !important;
+      }
+
+      .contact-icon svg {
+        width: 2.85mm !important;
+        height: 2.85mm !important;
+      }
+
+      /* Cuerpo */
+      .cv-body {
+        display: grid !important;
+        grid-template-columns: 66mm minmax(0, 1fr) !important;
+        align-items: stretch !important;
+      }
+
+      .cv-aside {
+        order: 1 !important;
+        padding: 6.8mm 5.5mm 10mm 12mm !important;
+        border-top: 0 !important;
+        border-right: 0.6pt solid #e3ddd2 !important;
+        background: #f7f5f1 !important;
+      }
+
+      .cv-main {
+        order: 2 !important;
+        padding: 6.8mm 12mm 10mm 7.5mm !important;
+        background: #fff !important;
+      }
+
+      .section-block + .section-block {
+        margin-top: 7.4mm !important;
+      }
+
+      .section-head {
+        gap: 2.2mm !important;
+      }
+
+      .section-mark {
+        width: 2mm !important;
+        height: 2mm !important;
+        border-radius: 0.3mm !important;
+        box-shadow: none !important;
+      }
+
+      .section-title,
+      .cv-main .section-title {
+        font-size: 15.5pt !important;
+        line-height: 1.05 !important;
+      }
+
+      .cv-aside .section-title {
+        font-size: 13.6pt !important;
+      }
+
+      .section-rule,
+      .cv-aside .section-rule {
+        margin-top: 2.8mm !important;
+        background: #d7dde5 !important;
+      }
+
+      .about-text {
+        margin-top: 3.6mm !important;
+        max-width: none !important;
+        font-size: 10.2pt !important;
+        line-height: 1.58 !important;
+        color: #33475c !important;
+      }
+
+      .skill-list {
+        grid-template-columns: minmax(0, 1fr) !important;
+        column-gap: 0 !important;
+        margin-top: 3mm !important;
+      }
+
+      .skill-item {
+        gap: 2.1mm !important;
+        padding: 1.55mm 0 !important;
+        border-bottom: 0.5pt solid #e5dfd5 !important;
+        font-size: 9.2pt !important;
+        line-height: 1.3 !important;
+        color: #2c3e50 !important;
+        break-inside: avoid;
+      }
+
+      .skill-item:last-child {
+        border-bottom-color: transparent !important;
+      }
+
+      .skill-check {
+        width: 3.8mm !important;
+        height: 3.8mm !important;
+        border: 0.5pt solid #b9cde1 !important;
+        background: #fff !important;
+        box-shadow: none !important;
+      }
+
+      .skill-check svg {
+        width: 2.3mm !important;
+        height: 2.3mm !important;
+      }
+
+      .edu-list {
+        gap: 2.5mm !important;
+        margin-top: 3.2mm !important;
+      }
+
+      .edu-card {
+        padding: 3.1mm 3mm 3.3mm !important;
+        border: 0.5pt solid #e1dacd !important;
+        border-radius: 2.2mm !important;
+        background: #fff !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+
+      .edu-icon {
+        width: 3.9mm !important;
+        height: 3.9mm !important;
+      }
+
+      .edu-card h3 {
+        margin-top: 2.1mm !important;
+        font-size: 9.4pt !important;
+        line-height: 1.3 !important;
+      }
+
+      .edu-card p {
+        margin-top: 0.6mm !important;
+        font-size: 8.7pt !important;
+        line-height: 1.35 !important;
+      }
+
+      .date-chip {
+        padding: 0.75mm 2.05mm !important;
+        border-width: 0.5pt !important;
+        font-size: 7pt !important;
+        letter-spacing: 0.11em !important;
+      }
+
+      .timeline {
+        gap: 4.8mm !important;
+        margin-top: 4.2mm !important;
+      }
+
+      .timeline::before {
+        top: 1.8mm !important;
+        bottom: 2.2mm !important;
+        left: 1.65mm !important;
+        background: #d5dce5 !important;
+      }
+
+      .timeline-item {
+        padding-left: 6.6mm !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .timeline-dot {
+        top: 0.8mm !important;
+        width: 3.4mm !important;
+        height: 3.4mm !important;
+        border-width: 0.7pt !important;
+        box-shadow: none !important;
+      }
+
+      .timeline-dot::after {
+        width: 1.25mm !important;
+        height: 1.25mm !important;
+      }
+
+      .timeline-meta {
+        gap: 2.5mm !important;
+      }
+
+      .timeline-line {
+        display: block !important;
+        background: #e2e8f0 !important;
+      }
+
+      .job-title {
+        margin-top: 1.55mm !important;
+        font-size: 11pt !important;
+        line-height: 1.25 !important;
+      }
+
+      .job-company {
+        gap: 1.2mm !important;
+        margin-top: 0.45mm !important;
+        font-size: 8.8pt !important;
+      }
+
+      .job-company svg {
+        width: 3mm !important;
+        height: 3mm !important;
+      }
+
+      .job-desc {
+        margin-top: 1.3mm !important;
+        font-size: 9.6pt !important;
+        line-height: 1.5 !important;
+        color: #33475c !important;
+      }
+
+      .print-footer {
+        position: fixed;
+        right: 12mm;
+        bottom: 5mm;
+        left: 12mm;
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        gap: 4mm;
+        padding-top: 2mm;
+        border-top: 0.5pt solid #d7dde5;
+        background: #fff;
+        font-size: 7pt;
+        font-weight: 500;
+        line-height: 1.2;
+        color: #64748b;
+      }
+    }
+  </style>
+</head>
+
+<body id="top" class="min-h-screen bg-paper font-sans text-slate-700 antialiased selection:bg-gold/30 selection:text-ink">
+
+  <a href="#contenido" class="skip-link no-print">Saltar al contenido</a>
+
+  <!-- Barra superior (no se imprime) -->
+  <header class="site-header no-print">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Alejandro Morales — Volver al inicio">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span>
+          <span class="brand-name">Alejandro Morales</span>
+          <span class="brand-role">Lic. en Administración</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-0.5 md:flex" aria-label="Secciones del currículum">
+        <a href="#perfil" class="nav-link">Perfil</a>
+        <a href="#experiencia" class="nav-link">Experiencia</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#formacion" class="nav-link">Formación</a>
+      </nav>
+
+      <button type="button" id="print-btn" class="print-btn" aria-label="Imprimir o guardar el currículum en PDF">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9V3h12v6"/>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+          <rect x="6" y="14" width="12" height="7" rx="1"/>
+        </svg>
+        <span>Imprimir CV</span>
+      </button>
+    </div>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <div class="page-wrap">
+    <article class="cv-card" aria-label="Currículum vitae de Alejandro Morales">
+
+      <!-- Portada -->
+      <header class="hero">
+        <div class="hero-grid">
+          <div class="hero-copy reveal reveal-1">
+            <p class="hero-eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              Currículum vitae
+            </p>
+            <h1 class="hero-name">Alejandro <span class="block">Morales</span></h1>
+            <p class="hero-role">LIC. EN ADMINISTRACIÓN</p>
+          </div>
+
+          <div class="hero-photo reveal reveal-2">
+            <div class="photo-frame">
+              <img src="foto.jpg" width="864" height="1152" alt="Retrato de Alejandro Morales" fetchpriority="high">
+            </div>
+          </div>
+
+          <ul class="hero-contact reveal reveal-3" aria-label="Datos de contacto">
+            <li>
+              <a class="contact-link" href="tel:5512345678" aria-label="Llamar al (55) 1234-5678">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.66 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.23a2 2 0 0 1 2.11-.45c.84.32 1.73.54 2.63.66A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <span>(55) 1234-5678</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="mailto:hola@sitioincreible.com" aria-label="Escribir a hola@sitioincreible.com">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </span>
+                <span>hola@sitioincreible.com</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="https://www.sitioincreible.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar www.sitioincreible.com (se abre en una pestaña nueva)">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M2 12h20"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                  </svg>
+                </span>
+                <span>www.sitioincreible.com</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </header>
+
+      <!-- Contenido -->
+      <div class="cv-body">
+
+        <!-- Columna lateral -->
+        <aside class="cv-aside" aria-label="Habilidades y formación académica">
+
+          <section id="habilidades" class="section-block reveal reveal-3">
+            <header class="section-head">
+              <span class="section-mark" aria-hidden="true"></span>
+              <h2 class="section-title">Habilidades</h2>
+            </header>
+            <div class="section-rule" aria-hidden="true"></div>
+
+            <ul class="skill-list">
+              <li class="skill-item">
+                <span class="skill-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                </span>
+                Liderazgo
+              </li>
+              <li class="skill-item">
+                <span class="skill-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                </span>
+                Comunicación asertiva
+              </li>
+              <li class="skill-item">
+                <span class="skill-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                </span>
+                Gestión de activos
+              </li>
+              <li class="skill-item">
+                <span class="skill-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                </span>
+                Resolución de problemas
+              </li>
+              <li class="skill-item">
+                <span class="skill-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                </span>
+                Elaboración de reportes
+              </li>
+              <li class="skill-item">
+                <span class="skill-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                </span>
+                Trabajo en equipo
+              </li>
+            </ul>
+          </section>
+
+          <section id="formacion" class="section-block reveal reveal-4">
+            <header class="section-head">
+              <span class="section-mark" aria-hidden="true"></span>
+              <h2 class="section-title">Educación</h2>
+            </header>
+            <div class="section-rule" aria-hidden="true"></div>
+
+            <div class="edu-list">
+              <article class="edu-card">
+                <div class="edu-top">
+                  <span class="date-chip">2010 – 2014</span>
+                  <svg class="edu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/>
+                    <path d="M22 10v6"/>
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>
+                  </svg>
+                </div>
+                <h3>Carrera en Administración</h3>
+                <p>Universidad Alta Pinta</p>
+              </article>
+
+              <article class="edu-card">
+                <div class="edu-top">
+                  <span class="date-chip">2014 – 2016</span>
+                  <svg class="edu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/>
+                    <path d="M22 10v6"/>
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>
+                  </svg>
+                </div>
+                <h3>Maestría en Finanzas</h3>
+                <p>Universidad Alta Pinta</p>
+              </article>
+            </div>
+          </section>
+
+        </aside>
+
+        <!-- Columna principal -->
+        <main id="contenido" class="cv-main">
+
+          <section id="perfil" class="section-block reveal reveal-3">
+            <header class="section-head">
+              <span class="section-mark" aria-hidden="true"></span>
+              <h2 class="section-title">Acerca de mí</h2>
+            </header>
+            <div class="section-rule" aria-hidden="true"></div>
+
+            <p class="about-text">
+              Profesional en <strong>Administración</strong> con sólida experiencia en
+              <strong>gestión operativa, análisis financiero y coordinación de equipos multidisciplinarios</strong>.
+              Orientado a la <strong>optimización de procesos</strong>, la elaboración de reportes estratégicos
+              y la toma de decisiones basadas en resultados.
+            </p>
+          </section>
+
+          <section id="experiencia" class="section-block reveal reveal-4">
+            <header class="section-head">
+              <span class="section-mark" aria-hidden="true"></span>
+              <h2 class="section-title">Experiencia laboral</h2>
+            </header>
+            <div class="section-rule" aria-hidden="true"></div>
+
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="date-chip">2014 – 2016</span>
+                  <span class="timeline-line" aria-hidden="true"></span>
+                </div>
+                <h3 class="job-title">Auxiliar Administrativo</h3>
+                <p class="job-company">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="7" width="20" height="14" rx="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                  </svg>
+                  Empresa Borcelle
+                </p>
+                <p class="job-desc">
+                  Apoyo integral en la gestión documental, control de inventarios, atención a proveedores
+                  y elaboración de informes periódicos para la dirección administrativa.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="date-chip">2016 – 2018</span>
+                  <span class="timeline-line" aria-hidden="true"></span>
+                </div>
+                <h3 class="job-title">Administración Contable</h3>
+                <p class="job-company">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="7" width="20" height="14" rx="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                  </svg>
+                  Empresa Borcelle
+                </p>
+                <p class="job-desc">
+                  Supervisión de registros contables, conciliaciones bancarias, control presupuestario
+                  y seguimiento de facturación para garantizar el cumplimiento normativo.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="date-chip">2018 – 2021</span>
+                  <span class="timeline-line" aria-hidden="true"></span>
+                </div>
+                <h3 class="job-title">Gerente del Área de Administración</h3>
+                <p class="job-company">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="7" width="20" height="14" rx="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                  </svg>
+                  Empresa Borcelle
+                </p>
+                <p class="job-desc">
+                  Dirección de operaciones administrativas, planificación financiera anual y liderazgo
+                  de equipos enfocados en mejorar la eficiencia operativa.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="date-chip">2021 – 2024</span>
+                  <span class="timeline-line" aria-hidden="true"></span>
+                </div>
+                <h3 class="job-title">Jefe en Administración</h3>
+                <p class="job-company">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="7" width="20" height="14" rx="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                  </svg>
+                  Empresa Borcelle
+                </p>
+                <p class="job-desc">
+                  Coordinación general de recursos corporativos, evaluación de indicadores clave de
+                  desempeño e implementación de estrategias de mejora continua.
+                </p>
+              </li>
+            </ol>
+          </section>
+
+        </main>
+      </div>
+
+      <!-- Pie visible solo al imprimir -->
+      <footer class="print-footer" aria-hidden="true">
+        <span>Currículum Vitae — Alejandro Morales</span>
+        <span>Lic. en Administración</span>
+      </footer>
+    </article>
+
+    <!-- Pie de página web -->
+    <footer class="site-footer no-print">
+      <p>Currículum vitae de <strong>Alejandro Morales</strong></p>
+      <a href="#top" class="back-top">
+        Volver arriba
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 19V5"/>
+          <path d="m5 12 7-7 7 7"/>
+        </svg>
+      </a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var printBtn = document.getElementById('print-btn');
+      var progressBar = document.getElementById('scroll-progress');
+
+      if (printBtn) {
+        printBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      if (progressBar) {
+        var updateProgress = function () {
+          var doc = document.documentElement;
+          var max = doc.scrollHeight - window.innerHeight;
+          var ratio = max > 0 ? window.scrollY / max : 0;
+          ratio = Math.max(0, Math.min(1, ratio));
+          progressBar.style.width = (ratio * 100) + '%';
+        };
+
+        updateProgress();
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        window.addEventListener('resize', updateProgress);
+      }
+    })();
+  </script>
+</body>
+</html>
