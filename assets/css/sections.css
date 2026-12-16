@@ -1,0 +1,605 @@
+/* ============================================================
+   CV — Alejandro Morales
+   Secciones: perfil, experiencia, habilidades, formación,
+   contacto, pie de página y animaciones
+   ============================================================ */
+
+/* ---------- Perfil ---------- */
+
+.about {
+  max-width: 64ch;
+  margin: 0;
+  color: #b6c8db;
+  font-size: 1.06rem;
+  line-height: 1.85;
+}
+
+.about strong {
+  color: #f2f8ff;
+  font-weight: 600;
+}
+
+.about strong.accent {
+  color: #9adcff;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+}
+
+.highlight {
+  padding: 1.05rem;
+  border: 1px solid var(--line-soft);
+  border-radius: 0.9rem;
+  background: linear-gradient(180deg, rgba(148, 180, 214, 0.045), rgba(148, 180, 214, 0.015));
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.highlight:hover {
+  border-color: rgba(56, 189, 248, 0.3);
+  transform: translateY(-2px);
+}
+
+.highlight-icon {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 0.55rem;
+  background: rgba(56, 189, 248, 0.1);
+  color: #7dd3fc;
+}
+
+.highlight-icon .icon {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.highlight h3 {
+  margin: 0.7rem 0 0;
+  color: #eef7ff;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.highlight p {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+/* ---------- Experiencia ---------- */
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  left: 7px;
+  width: 1px;
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.55), rgba(56, 189, 248, 0.16) 30%, rgba(148, 180, 214, 0.1));
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 1.55rem;
+  left: 0;
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: var(--bg);
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.1), 0 0 14px rgba(56, 189, 248, 0.45);
+}
+
+.timeline-dot::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.job-card {
+  position: relative;
+  padding: 1.3rem 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: linear-gradient(180deg, rgba(15, 27, 45, 0.75), rgba(8, 15, 26, 0.85));
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.job-card:hover {
+  border-color: rgba(56, 189, 248, 0.32);
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(56, 189, 248, 0.06);
+  transform: translateY(-2px);
+}
+
+.job-card::before {
+  content: "";
+  position: absolute;
+  top: 1.1rem;
+  bottom: 1.1rem;
+  left: 0;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--accent), rgba(37, 99, 235, 0.15));
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.job-card:hover::before {
+  opacity: 1;
+}
+
+.job-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.job-title {
+  margin: 0.7rem 0 0;
+  color: #f2f8ff;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.job-company {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.3rem 0 0;
+  color: #7dd3fc;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.job-company .icon {
+  width: 0.9rem;
+  height: 0.9rem;
+  flex: none;
+}
+
+.job-desc {
+  margin: 0.65rem 0 0;
+  color: #a7bacd;
+  font-size: 0.93rem;
+  line-height: 1.75;
+}
+
+/* ---------- Habilidades ---------- */
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.7rem 0.75rem;
+  border: 1px solid var(--line-soft);
+  border-radius: 0.7rem;
+  background: rgba(148, 180, 214, 0.03);
+  color: #cfdeee;
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.skill:hover {
+  border-color: rgba(56, 189, 248, 0.28);
+  background: rgba(56, 189, 248, 0.05);
+  color: #fff;
+}
+
+.skill-icon {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+  border-radius: 0.45rem;
+  background: rgba(56, 189, 248, 0.1);
+  color: #7dd3fc;
+}
+
+.skill-icon .icon {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+/* ---------- Formación ---------- */
+
+.edu-list {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.edu-card {
+  position: relative;
+  padding: 1.05rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: linear-gradient(180deg, rgba(15, 27, 45, 0.7), rgba(8, 15, 26, 0.8));
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.edu-card:hover {
+  border-color: rgba(56, 189, 248, 0.3);
+  transform: translateY(-2px);
+}
+
+.edu-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.edu-icon {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  border-radius: 0.5rem;
+  background: rgba(56, 189, 248, 0.1);
+  color: #7dd3fc;
+}
+
+.edu-icon .icon {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.edu-card h3 {
+  margin: 0.7rem 0 0;
+  color: #eef7ff;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+.edu-card p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.edu-card .date-chip {
+  padding: 0.24rem 0.5rem;
+  font-size: 0.62rem;
+}
+
+/* ---------- Contacto ---------- */
+
+.contact-card {
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: linear-gradient(180deg, rgba(15, 27, 45, 0.75), rgba(8, 15, 26, 0.85));
+  box-shadow: var(--shadow);
+}
+
+.contact-list {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-list a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 0.55rem;
+  border-radius: 0.6rem;
+  color: #c8d9ea;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-list a:hover {
+  background: rgba(56, 189, 248, 0.07);
+  color: #fff;
+}
+
+.contact-ico {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+  border: 1px solid var(--line-soft);
+  border-radius: 0.5rem;
+  background: rgba(148, 180, 214, 0.04);
+  color: #7dd3fc;
+}
+
+.contact-ico .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.contact-text {
+  display: grid;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.contact-text small {
+  color: var(--muted-2);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.contact-text span {
+  color: inherit;
+  font-size: 0.84rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.contact-actions {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line-soft);
+}
+
+.contact-actions .btn {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.8rem;
+}
+
+/* ---------- Pie de página ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--line-soft);
+  background: rgba(5, 9, 17, 0.6);
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding-top: 1.8rem;
+  padding-bottom: 2rem;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.brand-mark--sm {
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.65rem;
+  font-size: 0.7rem;
+}
+
+.footer-brand p {
+  margin: 0;
+}
+
+.footer-brand strong {
+  display: block;
+  color: #e8f0fa;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.footer-brand span {
+  display: block;
+  color: var(--muted-2);
+  font-size: 0.68rem;
+  line-height: 1.3;
+}
+
+.footer-note {
+  margin: 0;
+  color: var(--muted-2);
+  font-size: 0.75rem;
+}
+
+.back-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.back-top:hover {
+  color: var(--accent);
+}
+
+.back-top .icon {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+/* ---------- Botón flotante de WhatsApp ---------- */
+
+.wa-fab {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 999px;
+  background: linear-gradient(140deg, #22c55e, #128c4a);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 18px 40px -16px rgba(18, 140, 74, 0.8);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wa-fab .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.wa-fab span {
+  display: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.wa-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 44px -16px rgba(18, 140, 74, 0.9);
+}
+
+.wa-fab:active {
+  transform: translateY(0) scale(0.97);
+}
+
+/* ---------- Animaciones de entrada ---------- */
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s cubic-bezier(0.22, 0.75, 0.25, 1), transform 0.7s cubic-bezier(0.22, 0.75, 0.25, 1);
+  transition-delay: var(--d, 0ms);
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (min-width: 480px) {
+  .skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 640px) {
+  .highlights {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .wa-fab {
+    width: auto;
+    height: 3.1rem;
+    padding: 0 1rem 0 0.85rem;
+  }
+
+  .wa-fab span {
+    display: inline;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .pulse {
+    animation: none;
+  }
+
+  .scroll-progress {
+    display: none;
+  }
+
+  .btn,
+  .brand-mark,
+  .nav-link,
+  .contact-strip a,
+  .highlight,
+  .job-card,
+  .job-card::before,
+  .skill,
+  .edu-card,
+  .contact-list a,
+  .back-top,
+  .wa-fab {
+    transition: none;
+  }
+
+  .btn:hover,
+  .highlight:hover,
+  .job-card:hover,
+  .edu-card:hover,
+  .wa-fab:hover {
+    transform: none;
+  }
+}
