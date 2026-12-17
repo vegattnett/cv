@@ -1,0 +1,41 @@
+
+Actúa como un desarrollador web frontend senior y diseñador UI/UX especializado en la creación de currículums profesionales (CV) en formato web.
+
+OBJETIVO:
+Quiero transformar mi currículum actual, que ya existe en este repositorio con el nombre "cv-Edgar" y la foto de la persona con el nombre "5" , en un sitio web profesional, moderno, elegante y adaptable a dispositivos móviles.
+
+IMPORTANTE:
+Quiero un diseño inspirado en su distribución, organización, navegación y presentación visual, pero adaptado a mi perfil profesional y a mi información real.
+
+FASE 1. ANALIZAR EL PROYECTO EXISTENTE
+
+1. Examina todos los archivos y carpetas del repositorio.
+2. Localiza el proyecto o carpeta llamado "cv-Edgar".
+3. Identifica el currículum existente y lee cuidadosamente toda su información.
+4. Identifica los datos personales, formación académica, experiencia laboral, conocimientos técnicos, cursos, certificaciones y habilidades.
+5. Revisa si existen fotografías, documentos, imágenes o archivos que puedan aprovecharse.
+6. Conserva toda la información válida del CV original.
+7. No inventes empresas, cargos, fechas, títulos académicos, certificaciones, teléfonos ni experiencia profesional.
+8. Si falta algún dato, simplemente omítelo o deja una estructura preparada para completarlo posteriormente.
+
+FASE 2. DISEÑO VISUAL
+
+Desarrolla un CV web con una estética profesional y tecnológica.
+
+Características del diseño:
+
+- Diseño moderno, minimalista y elegante.
+- Apariencia profesional similar a un portafolio tecnológico.
+- Fondo oscuro elegante, con tonos azul marino o grafito.
+- Colores de acento azul eléctrico o cyan.
+- Tipografía moderna y fácil de leer.
+- Tarjetas con bordes sutiles.
+- Separadores visuales entre secciones.
+- Iconografía sencilla.
+- Animaciones discretas, sin afectar el rendimiento.
+- Excelente distribución de espacios.
+- Diseño completamente responsive.
+
+Diseño visual: https://vegattnett.github.io/cv-Edgar/
+
+Publica esta página en GitHub Pages. No subas el archivo cv-Edgar.pdf: agrégalo a .gitignore. Inicializa git en la rama main, guarda los archivos en un commit, crea con gh un repositorio público llamado cv en mi cuenta y súbelo. Después activa GitHub Pages desde la rama main, carpeta raíz. Al final dame la dirección pública de mi página.

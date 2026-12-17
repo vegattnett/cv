@@ -1,16 +1,16 @@
-/* ============================================================
-   CV — Alejandro Morales
-   Estilos de impresión: A4, limpio y legible en papel
-   ============================================================ */
-
-.print-footer {
-  display: none;
-}
+/* ==========================================================================
+   CV web — Edgar Ronald Vega Montaño
+   print.css · Versión imprimible / exportable a PDF en tema claro
+   ========================================================================== */
 
 @media print {
   @page {
     size: A4;
-    margin: 0;
+    margin: 11mm 12mm 14mm;
+  }
+
+  :root {
+    color-scheme: light;
   }
 
   html {
@@ -19,416 +19,641 @@
 
   html,
   body {
-    width: 100%;
-    margin: 0 !important;
-    padding: 0 !important;
-    background: #fff !important;
-    color: #1f2f42 !important;
-    font-size: 10pt;
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #111827 !important;
+    font-size: 9.6pt;
+    line-height: 1.5;
   }
 
-  * {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
+  /* Ocultar elementos interactivos y decorativos */
   .site-header,
-  .site-footer,
+  .mobile-menu,
   .wa-fab,
   .skip-link,
+  .hero-bg,
   .hero-actions,
+  .portrait-badge,
   .hero-facts,
-  .highlights,
+  .back-top,
+  .footer-note,
+  .site-footer,
   .contact-actions,
-  .scroll-progress,
-  .mobile-menu,
-  .portrait-badge {
+  .sprite {
     display: none !important;
   }
 
   .container {
-    max-width: none !important;
-    padding: 0 !important;
+    width: 100%;
+    max-width: none;
+    margin: 0;
   }
 
+  /* Revelado: todo visible al imprimir */
   .js .reveal {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
   }
 
-  /* Portada */
-  .hero {
-    overflow: visible !important;
-    padding: 9mm 12mm 5mm !important;
-    border-bottom: 1.4pt solid #0f2238;
+  a {
+    color: inherit;
+    text-decoration: none;
   }
 
-  .hero::before,
-  .hero::after,
-  .portrait::before {
-    display: none !important;
+  /* ----------------------------------------------------------------------
+     Portada compacta
+     ---------------------------------------------------------------------- */
+  .hero {
+    padding: 0 0 5mm;
+    overflow: visible;
   }
 
   .hero-grid {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) 28mm !important;
-    gap: 7mm !important;
-    align-items: center !important;
-  }
-
-  .hero-copy {
-    order: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 31mm;
+    align-items: center;
+    gap: 7mm;
   }
 
   .hero-photo {
-    order: 2;
-    justify-content: flex-end !important;
+    order: 0;
+    justify-content: flex-end;
+    padding: 0;
   }
 
   .portrait {
-    width: 28mm !important;
+    width: 31mm;
+  }
+
+  .portrait::before {
+    display: none;
   }
 
   .portrait-frame {
-    padding: 0.8mm !important;
-    border: 0.5pt solid #cfd9e4 !important;
-    border-radius: 2.5mm !important;
-    background: #fff !important;
-    box-shadow: none !important;
+    padding: 1.2mm;
+    border-radius: 3.6mm;
+    background: #cbd5e1;
+    box-shadow: none;
   }
 
-  .portrait-frame::after {
-    display: none !important;
-  }
-
-  .portrait img {
-    border-radius: 1.8mm !important;
+  .portrait-frame img {
+    border-radius: 2.8mm;
   }
 
   .eyebrow {
-    gap: 2mm !important;
-    color: #64748b !important;
-    font-size: 7pt !important;
+    color: #0369a1;
+    font-size: 8pt;
+    letter-spacing: 0.14em;
   }
 
   .eyebrow::before {
-    width: 6mm !important;
-    background: #b58a4e !important;
+    background: #0369a1;
   }
 
   .hero-name {
-    margin-top: 2mm !important;
-    color: #0f2238 !important;
-    font-size: 27pt !important;
-    letter-spacing: -0.02em !important;
-    line-height: 1 !important;
+    margin-top: 1.6mm;
+    font-size: 21pt;
+    line-height: 1.08;
+    color: #0f172a;
   }
 
   .hero-name span {
-    color: #0f2238 !important;
-    background: none !important;
-    -webkit-text-fill-color: #0f2238 !important;
+    display: inline;
+    background: none;
+    color: #0369a1;
+    -webkit-text-fill-color: #0369a1;
   }
 
   .hero-role {
-    margin-top: 2.4mm !important;
-    color: #235c94 !important;
-    font-size: 8pt !important;
-    letter-spacing: 0.18em !important;
+    display: block;
+    max-width: none;
+    margin-top: 2mm;
+    font-size: 11pt;
+    color: #334155;
   }
 
-  .pulse {
-    display: none !important;
+  .hero-role .pulse {
+    display: none;
   }
 
   .hero-lead {
-    max-width: none !important;
-    margin-top: 2mm !important;
-    color: #33475c !important;
-    font-size: 9.4pt !important;
-    line-height: 1.45 !important;
+    max-width: none;
+    margin-top: 1.8mm;
+    font-size: 9.4pt;
+    line-height: 1.5;
+    color: #475569;
   }
 
   .contact-strip {
-    gap: 1.5mm 4mm !important;
-    margin-top: 2.6mm !important;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1mm 5mm;
+    margin-top: 3mm;
   }
 
-  .contact-strip a {
-    gap: 1.5mm !important;
-    padding: 0 !important;
-    border: 0 !important;
-    background: none !important;
-    color: #24384f !important;
-    font-size: 8.2pt !important;
+  .contact-strip a,
+  .contact-item {
+    font-size: 8.8pt;
+    color: #334155;
   }
 
   .contact-strip .icon {
-    width: 3mm !important;
-    height: 3mm !important;
-    color: #235c94 !important;
+    width: 3.2mm;
+    height: 3.2mm;
+    color: #0369a1;
   }
 
-  .contact-strip .is-wa {
-    display: none !important;
-  }
-
-  /* Rejilla */
+  /* ----------------------------------------------------------------------
+     Rejilla y secciones
+     ---------------------------------------------------------------------- */
   .cv-grid {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) 58mm !important;
-    grid-template-areas: "main aside" !important;
-    gap: 0 !important;
-    padding: 0 !important;
-  }
-
-  .cv-main {
-    grid-area: main !important;
-    display: block !important;
-    padding: 6mm 6mm 8mm 12mm !important;
+    display: block;
   }
 
   .cv-aside {
-    grid-area: aside !important;
-    display: block !important;
-    padding: 6mm 12mm 8mm 6mm !important;
-    border-left: 0.5pt solid #dfe5ec;
-    background: #f7f9fb !important;
+    display: block;
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
   }
 
-  .cv-main .section + .section,
-  .cv-aside .section + .section {
-    margin-top: 5mm !important;
+  .section {
+    margin-top: 4.5mm !important;
+    padding-top: 4mm !important;
+    border-top: 1px solid #d7dee8 !important;
+  }
+
+  .cv-main > .section:first-child,
+  .cv-aside > .section:first-child {
+    margin-top: 4mm !important;
+    padding-top: 4mm !important;
+    border-top: 1px solid #d7dee8 !important;
   }
 
   .section-head,
   .side-head {
-    margin-bottom: 2.5mm !important;
-    padding-bottom: 1.6mm !important;
-    border-bottom: 0.6pt solid #d7dde5 !important;
+    margin-bottom: 2.6mm;
   }
 
   .section-kicker {
-    gap: 1.5mm !important;
-    color: #235c94 !important;
-    font-size: 6.4pt !important;
-    letter-spacing: 0.18em !important;
+    font-size: 7.6pt;
+    letter-spacing: 0.14em;
+    color: #0369a1;
   }
 
   .section-kicker span {
-    display: none !important;
+    padding: 0.3mm 1.5mm;
+    border-color: #bae6fd;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 7.4pt;
   }
 
   .section-title {
-    color: #0f2238 !important;
-    font-size: 14pt !important;
+    margin-top: 1mm;
+    font-size: 14pt;
+    color: #0f172a;
   }
 
   .side-title {
-    margin-top: 0 !important;
-    color: #0f2238 !important;
-    font-size: 10.5pt !important;
+    margin-top: 0.8mm;
+    font-size: 12pt;
+    color: #0f172a;
   }
 
-  /* Perfil */
   .about {
-    color: #33475c !important;
-    font-size: 9.4pt !important;
-    line-height: 1.55 !important;
+    font-size: 9.6pt;
+    line-height: 1.55;
+    color: #1f2937;
   }
 
   .about strong {
-    color: #0f2238 !important;
+    color: #0f172a;
+  }
+
+  .about .accent {
+    background: none;
+    color: #0369a1;
+    -webkit-text-fill-color: #0369a1;
+  }
+
+  /* Tarjetas en claro */
+  .highlight,
+  .job-card,
+  .tech-card,
+  .edu-card,
+  .skill,
+  .lang-card,
+  .info-card,
+  .contact-card {
+    border: 1px solid #d7dee8 !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    translate: none !important;
+  }
+
+  .highlight,
+  .job-card,
+  .tech-card,
+  .edu-card,
+  .lang-card,
+  .info-card,
+  .contact-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .highlight::before,
+  .edu-card--featured::before {
+    display: none;
+  }
+
+  .highlight {
+    padding: 3mm 3.4mm;
+    border-radius: 2.6mm;
+  }
+
+  .highlight-icon,
+  .tech-icon,
+  .edu-icon,
+  .lang-code,
+  .info-icon,
+  .contact-ico {
+    border-color: #bae6fd !important;
+    background: #e0f2fe !important;
+    color: #0369a1 !important;
+    box-shadow: none !important;
+  }
+
+  .highlight h3 {
+    margin-top: 2mm;
+    font-size: 9.8pt;
+    color: #0f172a;
+  }
+
+  .highlight p {
+    margin-top: 0.8mm;
+    font-size: 8.6pt;
+    line-height: 1.45;
+    color: #475569;
   }
 
   /* Experiencia */
   .timeline {
-    gap: 3mm !important;
+    padding-left: 6mm;
   }
 
-  .timeline::before,
-  .timeline-dot {
-    display: none !important;
+  .timeline::before {
+    left: 1.6mm;
+    top: 3mm;
+    bottom: 3mm;
+    width: 0.5mm;
+    background: #cbd5e1;
   }
 
   .timeline-item {
-    padding-left: 0 !important;
-    break-inside: avoid;
-    page-break-inside: avoid;
+    padding-bottom: 3.4mm;
+  }
+
+  .timeline-dot {
+    left: -6mm;
+    top: 4.4mm;
+    width: 3.4mm;
+    height: 3.4mm;
+    border: 0.5mm solid #0369a1;
+    background: #ffffff;
+    box-shadow: none;
+  }
+
+  .timeline-item:first-child .timeline-dot {
+    background: #0369a1;
+    box-shadow: none;
   }
 
   .job-card {
-    padding: 2.8mm 3mm !important;
-    border: 0.5pt solid #dfe5ec !important;
-    border-radius: 2mm !important;
-    background: #fff !important;
-    box-shadow: none !important;
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
-
-  .job-card::before {
-    display: none !important;
+    padding: 3.2mm 3.8mm;
+    border-radius: 2.6mm;
   }
 
   .job-top {
-    gap: 2mm !important;
+    margin-bottom: 1.8mm;
   }
 
   .date-chip {
-    padding: 0.5mm 1.8mm !important;
-    border: 0.5pt solid #cfd9e4 !important;
-    background: #f1f6fb !important;
-    color: #235c94 !important;
-    font-size: 6.6pt !important;
-    letter-spacing: 0.08em !important;
+    padding: 0.5mm 2mm;
+    border-color: #bae6fd;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 7.8pt;
+  }
+
+  .date-chip--live {
+    border-color: #a7f3d0;
+    background: #d1fae5;
+    color: #047857;
+  }
+
+  .live-dot {
+    width: 1.6mm;
+    height: 1.6mm;
+    background: #059669;
+    animation: none;
   }
 
   .job-title {
-    margin-top: 1.2mm !important;
-    color: #0f2238 !important;
-    font-size: 10pt !important;
+    font-size: 11pt;
+    color: #0f172a;
   }
 
   .job-company {
-    gap: 1mm !important;
-    margin-top: 0.3mm !important;
-    color: #235c94 !important;
-    font-size: 7.8pt !important;
+    margin-top: 0.8mm;
+    font-size: 9pt;
+    color: #0369a1;
   }
 
   .job-company .icon {
-    width: 2.6mm !important;
-    height: 2.6mm !important;
+    width: 3.2mm;
+    height: 3.2mm;
+    color: #0369a1;
+  }
+
+  .job-desc,
+  .job-list li {
+    font-size: 9pt;
+    line-height: 1.5;
+    color: #1f2937;
   }
 
   .job-desc {
-    margin-top: 1mm !important;
-    color: #33475c !important;
-    font-size: 8.3pt !important;
-    line-height: 1.45 !important;
+    margin-top: 1.8mm;
   }
 
-  /* Habilidades */
-  .skill-grid {
-    grid-template-columns: 1fr !important;
-    gap: 1.2mm !important;
+  .job-list {
+    gap: 1mm;
+    margin-top: 1.6mm;
   }
 
-  .skill {
-    gap: 1.5mm !important;
-    padding: 1.2mm 1.5mm !important;
-    border: 0.5pt solid #e2e8ef !important;
-    border-radius: 1.2mm !important;
-    background: #fff !important;
-    color: #2c3e50 !important;
-    font-size: 7.8pt !important;
+  .job-list li {
+    padding-left: 3.4mm;
   }
 
-  .skill-icon {
-    width: 3.4mm !important;
-    height: 3.4mm !important;
-    border-radius: 0.8mm !important;
+  .job-list li::before {
+    top: 0.6em;
+    width: 1.4mm;
+    height: 1.4mm;
+    background: #0369a1;
   }
 
-  .skill-icon .icon {
-    width: 2.2mm !important;
-    height: 2.2mm !important;
+  .job-list strong {
+    color: #0f172a;
+  }
+
+  /* Conocimientos técnicos */
+  .tech-grid {
+    gap: 2.6mm;
+  }
+
+  .tech-card {
+    grid-template-columns: 7mm minmax(0, 1fr);
+    gap: 3mm;
+    padding: 3.2mm 3.8mm;
+    border-radius: 2.6mm;
+  }
+
+  .tech-icon {
+    width: 7mm;
+    height: 7mm;
+    border-radius: 2mm;
+  }
+
+  .tech-icon .icon {
+    width: 3.8mm;
+    height: 3.8mm;
+  }
+
+  .tech-body h3 {
+    font-size: 10.2pt;
+    color: #0f172a;
+  }
+
+  .tech-body p {
+    margin-top: 1mm;
+    font-size: 9pt;
+    line-height: 1.5;
+    color: #1f2937;
+  }
+
+  .chip-row {
+    gap: 1.2mm;
+    margin-top: 2mm;
+  }
+
+  .chip {
+    padding: 0.4mm 2mm;
+    border-color: #d7dee8;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 7.8pt;
   }
 
   /* Formación */
-  .edu-list {
-    gap: 2mm !important;
+  .subhead {
+    margin-bottom: 2mm;
+    font-size: 8pt;
+    color: #334155;
+  }
+
+  .subhead .icon {
+    width: 3.4mm;
+    height: 3.4mm;
+    color: #0369a1;
+  }
+
+  .subhead--courses {
+    margin-top: 4mm;
+  }
+
+  .edu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.4mm;
   }
 
   .edu-card {
-    padding: 2.4mm 2.6mm !important;
-    border: 0.5pt solid #e2e8ef !important;
-    border-radius: 1.6mm !important;
-    background: #fff !important;
-    break-inside: avoid;
-    page-break-inside: avoid;
+    padding: 2.8mm 3.2mm;
+    border-radius: 2.6mm;
+  }
+
+  .edu-card--featured {
+    grid-column: 1 / -1;
+    padding: 3.2mm 3.8mm;
+    border-color: #7dd3fc !important;
+    background: #f0f9ff !important;
+  }
+
+  .edu-top {
+    margin-bottom: 1.6mm;
   }
 
   .edu-icon {
-    width: 3.6mm !important;
-    height: 3.6mm !important;
-    border-radius: 0.8mm !important;
+    width: 6mm;
+    height: 6mm;
+    border-radius: 1.8mm;
   }
 
   .edu-icon .icon {
-    width: 2.3mm !important;
-    height: 2.3mm !important;
+    width: 3.2mm;
+    height: 3.2mm;
   }
 
-  .edu-card h3 {
-    margin-top: 1.2mm !important;
-    color: #0f2238 !important;
-    font-size: 8.4pt !important;
+  .edu-top .date-chip {
+    font-size: 7.6pt;
+  }
+
+  .edu-card h4 {
+    font-size: 9.6pt;
+    color: #0f172a;
+  }
+
+  .edu-card--featured h4 {
+    font-size: 11pt;
+  }
+
+  .edu-note {
+    color: #64748b;
   }
 
   .edu-card p {
-    margin-top: 0.3mm !important;
-    color: #4b5b6e !important;
-    font-size: 7.6pt !important;
+    margin-top: 0.8mm;
+    font-size: 8.6pt;
+    color: #475569;
   }
 
-  .edu-card .date-chip {
-    font-size: 6.2pt !important;
+  .edu-card .edu-org {
+    color: #334155;
+  }
+
+  .edu-card .edu-meta {
+    margin-top: 1.2mm;
+    color: #0369a1;
+  }
+
+  /* Habilidades */
+  .skill-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6mm;
+  }
+
+  .skill {
+    padding: 1mm 2.4mm;
+    font-size: 8.4pt;
+    color: #1f2937;
+  }
+
+  .skill .icon {
+    width: 3.2mm;
+    height: 3.2mm;
+    color: #0369a1;
+  }
+
+  /* Idiomas e información adicional */
+  .lang-list,
+  .info-list {
+    gap: 1.8mm;
+  }
+
+  .lang-card,
+  .info-card {
+    padding: 2.4mm 3mm;
+    border-radius: 2.4mm;
+  }
+
+  .lang-code,
+  .info-icon {
+    width: 7mm;
+    height: 7mm;
+    border-radius: 2mm;
+  }
+
+  .lang-code {
+    font-size: 8pt;
+  }
+
+  .lang-top strong,
+  .info-top h3 {
+    font-size: 9.4pt;
+    color: #0f172a;
+  }
+
+  .level-chip {
+    padding: 0.3mm 1.6mm;
+    border-color: #d7dee8;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 7.6pt;
+  }
+
+  .level-chip--high {
+    border-color: #a7f3d0;
+    background: #d1fae5;
+    color: #047857;
+  }
+
+  .lang-note,
+  .info-body p {
+    margin-top: 0.8mm;
+    font-size: 8.4pt;
+    color: #475569;
   }
 
   /* Contacto */
   .contact-card {
-    padding: 0 !important;
-    border: 0 !important;
-    background: none !important;
-    box-shadow: none !important;
+    padding: 3mm 3.6mm;
+    border-radius: 2.6mm;
   }
 
-  .contact-list a {
-    gap: 1.5mm !important;
-    padding: 0.6mm 0 !important;
-    color: #24384f !important;
+  .contact-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1mm 4mm;
+  }
+
+  .contact-list li a,
+  .contact-row {
+    padding: 1mm 0;
+    margin: 0;
   }
 
   .contact-ico {
-    width: 3.4mm !important;
-    height: 3.4mm !important;
-    border: 0 !important;
-    background: none !important;
-    color: #235c94 !important;
-  }
-
-  .contact-ico .icon {
-    width: 2.4mm !important;
-    height: 2.4mm !important;
+    width: 6.4mm;
+    height: 6.4mm;
+    border-radius: 1.8mm;
   }
 
   .contact-text small {
-    display: none !important;
-  }
-
-  .contact-text span {
-    font-size: 7.4pt !important;
-  }
-
-  /* Pie de página impreso */
-  .print-footer {
-    position: fixed;
-    right: 12mm;
-    bottom: 4mm;
-    left: 12mm;
-    display: flex !important;
-    align-items: center;
-    justify-content: space-between;
-    gap: 4mm;
-    padding-top: 1.5mm;
-    border-top: 0.5pt solid #d7dde5;
-    background: #fff;
     color: #64748b;
-    font-size: 6.5pt;
-    font-weight: 500;
-    line-height: 1.2;
+    font-size: 7pt;
+  }
+
+  .contact-text > span {
+    color: #0f172a;
+    font-size: 8.8pt;
+  }
+
+  /* Pie de impresión */
+  .print-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 6mm;
+    margin-top: 5mm;
+    padding-top: 2.4mm;
+    border-top: 1px solid #d7dee8;
+    font-size: 7.8pt;
+    color: #64748b;
   }
 }

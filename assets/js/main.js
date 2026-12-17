@@ -1,142 +1,187 @@
-/* ============================================================
-   CV — Alejandro Morales
-   Navegación, progreso de lectura, animaciones y acción de impresión
-   ============================================================ */
-
+/* ==========================================================================
+   CV web — Edgar Ronald Vega Montaño
+   main.js · Navegación móvil, progreso de lectura, scrollspy,
+             animaciones de revelado y acción de impresión
+   ========================================================================== */
 (function () {
   'use strict';
 
+  var doc = document.documentElement;
+  var body = document.body;
   var header = document.querySelector('.site-header');
+  var progress = document.getElementById('scroll-progress');
   var menuToggle = document.querySelector('.menu-toggle');
   var mobileMenu = document.getElementById('mobile-menu');
-  var progress = document.getElementById('scroll-progress');
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link, .mobile-link'));
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Menú móvil ---------- */
+  doc.classList.add('js');
 
-  function closeMenu() {
-    if (!menuToggle || !mobileMenu) return;
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', 'Abrir menú');
-    mobileMenu.classList.remove('is-open');
-  }
-
-  if (menuToggle && mobileMenu) {
-    menuToggle.addEventListener('click', function () {
-      var isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-      if (isOpen) {
-        closeMenu();
-      } else {
-        menuToggle.setAttribute('aria-expanded', 'true');
-        menuToggle.setAttribute('aria-label', 'Cerrar menú');
-        mobileMenu.classList.add('is-open');
-      }
-    });
-
-    mobileMenu.addEventListener('click', function (event) {
-      if (event.target.closest('a, button')) closeMenu();
-    });
-
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape') closeMenu();
-    });
-
-    document.addEventListener('click', function (event) {
-      if (header && !header.contains(event.target)) closeMenu();
-    });
-
-    window.addEventListener('resize', function () {
-      if (window.innerWidth >= 960) closeMenu();
-    });
-  }
-
-  /* ---------- Imprimir / guardar como PDF ---------- */
-
-  Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (button) {
+  /* ------------------------------------------------------------------------
+     Impresión / descarga en PDF
+     ------------------------------------------------------------------------ */
+  document.querySelectorAll('[data-print]').forEach(function (button) {
     button.addEventListener('click', function () {
       window.print();
     });
   });
 
-  /* ---------- Barra de progreso ---------- */
-
-  function updateProgress() {
-    if (!progress) return;
-    var doc = document.documentElement;
-    var max = doc.scrollHeight - window.innerHeight;
-    var ratio = max > 0 ? window.scrollY / max : 0;
-    progress.style.width = Math.max(0, Math.min(1, ratio)) * 100 + '%';
+  /* ------------------------------------------------------------------------
+     Año dinámico del pie de página
+     ------------------------------------------------------------------------ */
+  var yearEl = document.getElementById('year');
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
   }
 
-  updateProgress();
-  window.addEventListener('scroll', updateProgress, { passive: true });
-  window.addEventListener('resize', updateProgress);
+  /* ------------------------------------------------------------------------
+     Menú móvil
+     ------------------------------------------------------------------------ */
+  function isMenuOpen() {
+    return mobileMenu && mobileMenu.classList.contains('is-open');
+  }
 
-  /* ---------- Aparición progresiva ---------- */
+  function setMenu(open) {
+    if (!menuToggle || !mobileMenu) return;
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    mobileMenu.classList.toggle('is-open', open);
+    body.classList.toggle('no-scroll', open);
+  }
 
-  var revealElements = document.querySelectorAll('.reveal');
+  if (menuToggle && mobileMenu) {
+    menuToggle.addEventListener('click', function () {
+      setMenu(!isMenuOpen());
+    });
 
-  if ('IntersectionObserver' in window) {
-    var revealObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObserver.unobserve(entry.target);
-        }
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        setMenu(false);
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-
-    Array.prototype.forEach.call(revealElements, function (element) {
-      revealObserver.observe(element);
     });
-  } else {
-    Array.prototype.forEach.call(revealElements, function (element) {
-      element.classList.add('is-visible');
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && isMenuOpen()) {
+        setMenu(false);
+        menuToggle.focus();
+      }
     });
-  }
 
-  /* ---------- Sección activa en la navegación ---------- */
+    document.addEventListener('click', function (event) {
+      if (isMenuOpen() && !mobileMenu.contains(event.target) && !menuToggle.contains(event.target)) {
+        setMenu(false);
+      }
+    });
 
-  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], .cv-aside section[id]'));
-
-  function setActive(id) {
-    navLinks.forEach(function (link) {
-      if (link.getAttribute('href') === '#' + id) {
-        link.setAttribute('aria-current', 'true');
-      } else {
-        link.removeAttribute('aria-current');
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 980 && isMenuOpen()) {
+        setMenu(false);
       }
     });
   }
 
-  if ('IntersectionObserver' in window && sections.length) {
-    var visibility = {};
+  /* ------------------------------------------------------------------------
+     Cabecera, barra de progreso y enlace activo (scrollspy)
+     ------------------------------------------------------------------------ */
+  var navLinks = Array.prototype.slice.call(
+    document.querySelectorAll('.main-nav .nav-link, .mobile-menu .mobile-link')
+  );
+  var sections = navLinks
+    .map(function (link) {
+      var id = (link.getAttribute('href') || '').replace('#', '');
+      return id ? document.getElementById(id) : null;
+    })
+    .filter(Boolean);
 
-    var navObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        visibility[entry.target.id] = entry.isIntersecting ? entry.intersectionRatio : 0;
-      });
+  var ticking = false;
 
-      var best = null;
-      var bestRatio = 0;
+  function updateOnScroll() {
+    ticking = false;
 
-      Object.keys(visibility).forEach(function (id) {
-        if (visibility[id] > bestRatio) {
-          bestRatio = visibility[id];
-          best = id;
+    var y = window.scrollY || window.pageYOffset || 0;
+    var headerHeight = header ? header.offsetHeight : 72;
+
+    if (header) {
+      header.classList.toggle('is-scrolled', y > 8);
+    }
+
+    if (progress) {
+      var max = doc.scrollHeight - window.innerHeight;
+      var pct = max > 0 ? Math.min(100, Math.max(0, (y / max) * 100)) : 0;
+      progress.style.width = pct.toFixed(2) + '%';
+    }
+
+    if (sections.length) {
+      var offset = headerHeight + 130;
+      var currentId = sections[0].id;
+
+      sections.forEach(function (section) {
+        if (section.getBoundingClientRect().top <= offset) {
+          currentId = section.id;
         }
       });
 
-      if (best) setActive(best);
-    }, { rootMargin: '-30% 0px -45% 0px', threshold: [0, 0.2, 0.5, 1] });
+      var atBottom = window.innerHeight + y >= doc.scrollHeight - 4;
+      if (atBottom) {
+        currentId = sections[sections.length - 1].id;
+      }
 
-    sections.forEach(function (section) {
-      navObserver.observe(section);
+      navLinks.forEach(function (link) {
+        var active = link.getAttribute('href') === '#' + currentId;
+        link.classList.toggle('is-active', active);
+        if (active) {
+          link.setAttribute('aria-current', 'true');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    }
+  }
+
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(updateOnScroll);
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+  updateOnScroll();
+
+  /* ------------------------------------------------------------------------
+     Animaciones discretas de revelado al hacer scroll
+     ------------------------------------------------------------------------ */
+  var revealItems = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+
+  function showAllReveals() {
+    revealItems.forEach(function (el) {
+      el.classList.add('is-visible');
     });
   }
 
-  /* ---------- Año del pie de página ---------- */
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    showAllReveals();
+  } else {
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -36px 0px' }
+    );
 
-  var year = document.getElementById('year');
-  if (year) year.textContent = String(new Date().getFullYear());
+    revealItems.forEach(function (el) {
+      observer.observe(el);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     Impresión: asegurar que todo el contenido sea visible
+     ------------------------------------------------------------------------ */
+  window.addEventListener('beforeprint', showAllReveals);
 })();
